@@ -21,7 +21,7 @@ The goal is to understand the code used in real pages—not just memorize syntax
 - [x] [08. mounted() and Page Initialization](02-Vue-Script/08-mounted-and-Page-Initialization.md)
 - [x] [09. Methods and Event Handling](02-Vue-Script/09-Methods-and-Event-Handling.md)
 - [x] [10. API Calls and Dropdown Data](02-Vue-Script/10-API-Calls-and-Dropdown-Data.md)
-- [ ] 11. Form Validation and File Upload
+- [x] [11. Form Validation and File Upload](02-Vue-Script/11-Form-Validation-and-File-Upload.md)
 - [ ] 12. Excel and PDF Export
 
 > **Learning rule:** We study one topic at a time using real project code. Notes are added only after the topic has been explained and understood.
@@ -41,6 +41,7 @@ VueJS-Learning/
 │   ├── 07-Understanding-data-in-Vue.md
 │   ├── 08-mounted-and-Page-Initialization.md
 │   ├── 09-Methods-and-Event-Handling.md
-│   └── 10-API-Calls-and-Dropdown-Data.md
+│   ├── 10-API-Calls-and-Dropdown-Data.md
+│   └── 11-Form-Validation-and-File-Upload.md
 └── README.md
 ```

@@ -11,6 +11,7 @@ The goal of this repository is to understand the code we use in real pages—not
 - [x] [01. Vue Components and Props](01-Vue-Page-Structure/01-Components-and-Props.md)
 - [x] [02. Loading Dialog and Conditional Rendering](01-Vue-Page-Structure/02-Loading-Dialog.md)
 - [x] [03. Year Dropdown and Form Binding](01-Vue-Page-Structure/03-Year-Dropdown-and-Form-Binding.md)
+- [x] [04. Conditional Buttons and Click Events](01-Vue-Page-Structure/04-Conditional-Buttons-and-Click-Events.md)
 
 ### Upcoming topics
 
@@ -28,6 +29,7 @@ VueJS-Learning/
 ├── 01-Vue-Page-Structure/
 │   ├── 01-Components-and-Props.md
 │   ├── 02-Loading-Dialog.md
-│   └── 03-Year-Dropdown-and-Form-Binding.md
+│   ├── 03-Year-Dropdown-and-Form-Binding.md
+│   └── 04-Conditional-Buttons-and-Click-Events.md
 └── README.md
 ```
